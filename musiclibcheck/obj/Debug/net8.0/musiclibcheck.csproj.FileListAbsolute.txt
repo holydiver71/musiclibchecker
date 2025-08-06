@@ -1,0 +1,14 @@
+/home/andy/Projects/musiclibchecker/musiclibcheck/bin/Debug/net8.0/musiclibcheck
+/home/andy/Projects/musiclibchecker/musiclibcheck/bin/Debug/net8.0/musiclibcheck.deps.json
+/home/andy/Projects/musiclibchecker/musiclibcheck/bin/Debug/net8.0/musiclibcheck.runtimeconfig.json
+/home/andy/Projects/musiclibchecker/musiclibcheck/bin/Debug/net8.0/musiclibcheck.dll
+/home/andy/Projects/musiclibchecker/musiclibcheck/bin/Debug/net8.0/musiclibcheck.pdb
+/home/andy/Projects/musiclibchecker/musiclibcheck/obj/Debug/net8.0/musiclibcheck.GeneratedMSBuildEditorConfig.editorconfig
+/home/andy/Projects/musiclibchecker/musiclibcheck/obj/Debug/net8.0/musiclibcheck.AssemblyInfoInputs.cache
+/home/andy/Projects/musiclibchecker/musiclibcheck/obj/Debug/net8.0/musiclibcheck.AssemblyInfo.cs
+/home/andy/Projects/musiclibchecker/musiclibcheck/obj/Debug/net8.0/musiclibcheck.csproj.CoreCompileInputs.cache
+/home/andy/Projects/musiclibchecker/musiclibcheck/obj/Debug/net8.0/musiclibcheck.dll
+/home/andy/Projects/musiclibchecker/musiclibcheck/obj/Debug/net8.0/refint/musiclibcheck.dll
+/home/andy/Projects/musiclibchecker/musiclibcheck/obj/Debug/net8.0/musiclibcheck.pdb
+/home/andy/Projects/musiclibchecker/musiclibcheck/obj/Debug/net8.0/musiclibcheck.genruntimeconfig.cache
+/home/andy/Projects/musiclibchecker/musiclibcheck/obj/Debug/net8.0/ref/musiclibcheck.dll

@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "musiclibcheck", "musiclibcheck\musiclibcheck.csproj", "{3D356C8E-FB3A-4F5A-9332-78269F1AE0F3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "musiclibcheck.Tests", "musiclibcheck.Tests\musiclibcheck.Tests.csproj", "{D2807D21-B3B1-4B1D-AC2E-7291FFC7231F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3D356C8E-FB3A-4F5A-9332-78269F1AE0F3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3D356C8E-FB3A-4F5A-9332-78269F1AE0F3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3D356C8E-FB3A-4F5A-9332-78269F1AE0F3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3D356C8E-FB3A-4F5A-9332-78269F1AE0F3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D2807D21-B3B1-4B1D-AC2E-7291FFC7231F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D2807D21-B3B1-4B1D-AC2E-7291FFC7231F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D2807D21-B3B1-4B1D-AC2E-7291FFC7231F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D2807D21-B3B1-4B1D-AC2E-7291FFC7231F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

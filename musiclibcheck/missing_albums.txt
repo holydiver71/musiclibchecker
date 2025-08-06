@@ -1,0 +1,1489 @@
+Music Library Check Summary
+===========================
+
+Collection Analysis:
+- Total albums in CSV collection: 1261
+- Albums found in digital library: 770
+- Albums missing from digital library: 491
+- Match percentage: 61.1%
+
+Digital Library Path: /media/andy/VinylRipsAndBandcamp/Metal
+CSV File: albums.csv
+Scan Date: 2025-08-06 23:23:06
+
+Missing Albums Details (491 albums):
+==================================================
+
+Missing: A II Z - No Fun After Midnight (1981)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/A II Z/1981. No Fun After Midnight
+
+Missing: Abigail; Vuil - Split (2017)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Abigail; Vuil/2017. Split
+
+Missing: AC/DC - High Voltage (1976)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/AC-DC/1976. High Voltage
+
+Missing: Accept - Restless & Wild (1982)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Accept/1982. Restless & Wild
+
+Missing: Accept - Balls To The Wall (1984)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Accept/1984. Balls To The Wall
+
+Missing: Accept - Metal Masters (1984)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Accept/1984. Metal Masters
+
+Missing: Accept - Kaizoku-Ban (1985)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Accept/1985. Kaizoku-Ban
+
+Missing: Accuser - Who Dominates Who? (1989)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Accuser/1989. Who Dominates Who-
+
+Missing: Acid Reign - Hangin' On The Telephone (1989)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Acid Reign/1989. Hangin' On The Telephone
+
+Missing: Acid Reign - Hangin' On The Telephone (1989)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Acid Reign/1989. Hangin' On The Telephone
+
+Missing: Acid Reign - Humanoia (1989)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Acid Reign/1989. Humanoia
+
+Missing: Acid Reign - Plan Of The Damned (2015)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Acid Reign/2015. Plan Of The Damned
+
+Missing: Aerosmith - Aerosmith's Greatest Hits (1980)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Aerosmith/1980. Aerosmith's Greatest Hits
+
+Missing: Agent Steel - Unstoppable Force (1986)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Agent Steel/1986. Unstoppable Force
+
+Missing: Alpha Tiger - Lady Liberty (2014)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Alpha Tiger/2014. Lady Liberty
+
+Missing: Amulet - Cut The Crap (2014)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Amulet/2014. Cut The Crap
+
+Missing: Amulet - The First (2014)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Amulet/2014. The First
+
+Missing: Amulet - Bloody Night (2015)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Amulet/2015. Bloody Night
+
+Missing: Amulet - The Inevitable War (2019)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Amulet/2019. The Inevitable War
+
+Missing: Anthrax - Fistful Of Metal (1984)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Anthrax/1984. Fistful Of Metal
+
+Missing: Anthrax - Armed And Dangerous (1985)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Anthrax/1985. Armed And Dangerous
+
+Missing: Anthrax - Indians (1986)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Anthrax/1986. Indians
+
+Missing: Anthrax - Indians (1986)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Anthrax/1986. Indians
+
+Missing: Anthrax - Madhouse (1986)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Anthrax/1986. Madhouse
+
+Missing: Anthrax - Madhouse (Live) (1986)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Anthrax/1986. Madhouse (Live)
+
+Missing: Anthrax - Among The Living (1987)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Anthrax/1987. Among The Living
+
+Missing: Anthrax - I Am The Law (1987)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Anthrax/1987. I Am The Law
+
+Missing: Anthrax - I Am The Law (1987)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Anthrax/1987. I Am The Law
+
+Missing: Anthrax - I Am The Law (1987)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Anthrax/1987. I Am The Law
+
+Missing: Anthrax - I'm The Man (1987)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Anthrax/1987. I'm The Man
+
+Missing: Anthrax - Make Me Laugh (1988)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Anthrax/1988. Make Me Laugh
+
+Missing: Anthrax - Make Me Laugh (Die Cut sleeve / Silver Injection Labels) (1988)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Anthrax/1988. Make Me Laugh (Die Cut sleeve - Silver Injection Labels)
+
+Missing: Anthrax - Make Me Laugh (Die Cut Sleeve) (1988)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Anthrax/1988. Make Me Laugh (Die Cut Sleeve)
+
+Missing: Anthrax - Make Me Laugh (Maxi) (1988)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Anthrax/1988. Make Me Laugh (Maxi)
+
+Missing: Anthrax - Make Me Laugh (Picture) (1988)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Anthrax/1988. Make Me Laugh (Picture)
+
+Missing: Anthrax - Make Me Laugh (Poster) (1988)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Anthrax/1988. Make Me Laugh (Poster)
+
+Missing: Anthrax - Make Me Laugh (Red) (1988)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Anthrax/1988. Make Me Laugh (Red)
+
+Missing: Anthrax - Make Me Laugh (Signed) (1988)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Anthrax/1988. Make Me Laugh (Signed)
+
+Missing: Anthrax - Make Me Laugh (Silver Injection Labels) (1988)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Anthrax/1988. Make Me Laugh (Silver Injection Labels)
+
+Missing: Anthrax - Make Me Laugh (Yellow) (1988)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Anthrax/1988. Make Me Laugh (Yellow)
+
+Missing: Anthrax - Anti-Social (1989)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Anthrax/1989. Anti-Social
+
+Missing: Anthrax - Penikufesin (1989)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Anthrax/1989. Penikufesin
+
+Missing: Anthrax - In My World (1990)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Anthrax/1990. In My World
+
+Missing: Anthrax - Black Lodge (1993)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Anthrax/1993. Black Lodge
+
+Missing: Anthrax - We've Come For You All (2003)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Anthrax/2003. We've Come For You All
+
+Missing: Anthrax - Anthems (2013)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Anthrax/2013. Anthems
+
+Missing: Anthrax - Metal Thrashing Mad (2015)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Anthrax/2015. Metal Thrashing Mad
+
+Missing: Anthrax - Thrash In Texas (2016)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Anthrax/2016. Thrash In Texas
+
+Missing: Anthrax - Chile On Hell (2018)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Anthrax/2018. Chile On Hell
+
+Missing: Anthrax - Kings Among Scotland (2018)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Anthrax/2018. Kings Among Scotland
+
+Missing: Anthrax - Boston Breakout (Massachusetts Broadcast 1993) (2020)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Anthrax/2020. Boston Breakout (Massachusetts Broadcast 1993)
+
+Missing: Anvil - Hard 'N' Heavy (1981)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Anvil/1981. Hard 'N' Heavy
+
+Missing: Anvil - Forged In Fire (1983)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Anvil/1983. Forged In Fire
+
+Missing: Apocalypse - Apocalypse (1988)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Apocalypse/1988. Apocalypse
+
+Missing: Arkham Witch - Hammerstorm (2015)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Arkham Witch/2015. Hammerstorm
+
+Missing: Artch - Another Return To Church Hill (1988)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Artch/1988. Another Return To Church Hill
+
+Missing: Atomkraft - Future Warriors (1985)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Atomkraft/1985. Future Warriors
+
+Missing: Atomkraft - Conductor Of Noize (1987)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Atomkraft/1987. Conductor Of Noize
+
+Missing: Atomkraft - Looking Back To The Future (2014)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Atomkraft/2014. Looking Back To The Future
+
+Missing: Atomkraft - Queen Of Death (2019)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Atomkraft/2019. Queen Of Death
+
+Missing: Attacker - Battle At Helms Deep (1985)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Attacker/1985. Battle At Helms Deep
+
+Missing: Bachman-Turner Overdrive - Japan Tour (1977)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Bachman-Turner Overdrive/1977. Japan Tour
+
+Missing: Bad News - Bad News (1987)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Bad News/1987. Bad News
+
+Missing: Barón Rojo - Volumen Brutal (1982)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Barón Rojo/1982. Volumen Brutal
+
+Missing: Bat - Axestacy (2019)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Bat/2019. Axestacy
+
+Missing: Black Sabbath - Black Sabbath (1970)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Black Sabbath/1970. Black Sabbath
+
+Missing: Blackfoot - Highway Song Live (1982)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Blackfoot/1982. Highway Song Live
+
+Missing: Blacklace - Unlaced (1984)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Blacklace/1984. Unlaced
+
+Missing: Blackwülf - Sinister Sides (2018)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Blackwülf/2018. Sinister Sides
+
+Missing: Blood Money - Red Raw And Bleeding! (1986)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Blood Money/1986. Red Raw And Bleeding!
+
+Missing: Blue Öyster Cult - Some Enchanted Evening (1978)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Blue Öyster Cult/1978. Some Enchanted Evening
+
+Missing: Blue Öyster Cult - Cultosaurus Erectus (1980)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Blue Öyster Cult/1980. Cultosaurus Erectus
+
+Missing: Blue Öyster Cult - Extraterrestrial Live (1982)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Blue Öyster Cult/1982. Extraterrestrial Live
+
+Missing: Bow Wow - Holy Expedition - Live (1983)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Bow Wow/1983. Holy Expedition - Live
+
+Missing: Bow Wow - Warning From Stardust (1983)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Bow Wow/1983. Warning From Stardust
+
+Missing: Bronz - Taken By Storm (1983)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Bronz/1983. Taken By Storm
+
+Missing: Bruce Dickinson - Skunkworks (1995)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Bruce Dickinson/1995. Skunkworks
+
+Missing: Bruce Dickinson - Scream For Me Sarajevo (2018)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Bruce Dickinson/2018. Scream For Me Sarajevo
+
+Missing: Bruce Dickinson - The Mandrake Project (2024)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Bruce Dickinson/2024. The Mandrake Project
+
+Missing: Candlemass - Epicus Doomicus Metallicus (1986)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Candlemass/1986. Epicus Doomicus Metallicus
+
+Missing: Candlemass - Tales Of Creation (1988)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Candlemass/1988. Tales Of Creation
+
+Missing: Candlemass - Lucifer Rising (2008)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Candlemass/2008. Lucifer Rising
+
+Missing: Chateaux - Firepower (1984)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Chateaux/1984. Firepower
+
+Missing: Chrome Molly - Thanx For The Angst (1988)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Chrome Molly/1988. Thanx For The Angst
+
+Missing: Cirith Ungol - One Foot In Hell (1986)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Cirith Ungol/1986. One Foot In Hell
+
+Missing: Cloven Hoof - Cloven Hoof (1984)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Cloven Hoof/1984. Cloven Hoof
+
+Missing: Cobra - The Eclipse (2018)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Cobra/2018. The Eclipse
+
+Missing: The Coup De Grace - The Coup De Grace (1990)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/The Coup De Grace/1990. The Coup De Grace
+
+Missing: Crossfire - See You In Hell (1984)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Crossfire/1984. See You In Hell
+
+Missing: The Cult - Dreamtime (1984)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/The Cult/1984. Dreamtime
+
+Missing: The Cult - Love (1985)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/The Cult/1985. Love
+
+Missing: The Cult - Electric (1987)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/The Cult/1987. Electric
+
+Missing: Cursed Slaughter - One Last Fixxx (2016)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Cursed Slaughter/2016. One Last Fixxx
+
+Missing: D.O.A. - World War 3 (2016)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/D.O.A./2016. World War 3
+
+Missing: The Dagger - The Dagger (2014)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/The Dagger/2014. The Dagger
+
+Missing: David Lee Roth - Crazy From The Heat (1985)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/David Lee Roth/1985. Crazy From The Heat
+
+Missing: David Lee Roth - Damn Good / Stand Up (1988)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/David Lee Roth/1988. Damn Good - Stand Up
+
+Missing: David Lee Roth - A Lil' Ain't Enough (1990)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/David Lee Roth/1990. A Lil' Ain't Enough
+
+Missing: Deathrow - Deception Ignored (1989)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Deathrow/1989. Deception Ignored
+
+Missing: Deliverance - Deliverance (1989)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Deliverance/1989. Deliverance
+
+Missing: Denner/Shermann - Satan's Tomb (2015)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Denner-Shermann/2015. Satan's Tomb
+
+Missing: Devil To Pay - Fate Is Your Muse (2013)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Devil To Pay/2013. Fate Is Your Muse
+
+Missing: Diamond Head - Lightning To The Nations (Remastered) (1980)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Diamond Head/1980. Lightning To The Nations (Remastered)
+
+Missing: Diamond Head - Shoot Out The Lights (1980)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Diamond Head/1980. Shoot Out The Lights
+
+Missing: Diamond Head - Sweet & Innocent (1980)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Diamond Head/1980. Sweet & Innocent
+
+Missing: Diamond Head - Waited Too Long / Play It Loud (1981)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Diamond Head/1981. Waited Too Long - Play It Loud
+
+Missing: Diamond Head - Four Cuts (1982)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Diamond Head/1982. Four Cuts
+
+Missing: Diamond Head - In The Heat Of The Night (1982)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Diamond Head/1982. In The Heat Of The Night
+
+Missing: Dio - Dream Evil (1987)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Dio/1987. Dream Evil
+
+Missing: Dio - Evil Or Divine (2003)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Dio/2003. Evil Or Divine
+
+Missing: Dio - Holy Diver Live (2013)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Dio/2013. Holy Diver Live
+
+Missing: Dio - Donington '87 (2022)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Dio/2022. Donington '87
+
+Missing: Dirty Looks - Cool From The Wire (1988)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Dirty Looks/1988. Cool From The Wire
+
+Missing: The Dogs D'Amour - In The Dynamite Jet Saloon (1988)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/The Dogs D'Amour/1988. In The Dynamite Jet Saloon
+
+Missing: The Dogs D'Amour - Errol Flynn (1989)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/The Dogs D'Amour/1989. Errol Flynn
+
+Missing: The Dogs D'Amour - A Graveyard Of Empty Bottles (Vol. 1) (1989)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/The Dogs D'Amour/1989. A Graveyard Of Empty Bottles (Vol. 1)
+
+Missing: The Dogs D'Amour - How Come It Never Rains... (1989)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/The Dogs D'Amour/1989. How Come It Never Rains...
+
+Missing: The Dogs D'Amour - Satellite Kid (1989)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/The Dogs D'Amour/1989. Satellite Kid
+
+Missing: The Dogs D'Amour - Trail Of Tears (1989)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/The Dogs D'Amour/1989. Trail Of Tears
+
+Missing: The Dogs D'Amour - Back On The Juice (1990)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/The Dogs D'Amour/1990. Back On The Juice
+
+Missing: The Dogs D'Amour - Straight (1990)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/The Dogs D'Amour/1990. Straight
+
+Missing: The Dogs D'Amour - Victims Of Success (1990)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/The Dogs D'Amour/1990. Victims Of Success
+
+Missing: The Dogs D'Amour - Victims Of Success (1990)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/The Dogs D'Amour/1990. Victims Of Success
+
+Missing: Dokken - Tooth And Nail (1984)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Dokken/1984. Tooth And Nail
+
+Missing: Dokken - Beast From The East (1988)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Dokken/1988. Beast From The East
+
+Missing: Doro - Strong And Proud (30 Years Of Rock And Metal) (2016)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Doro/2016. Strong And Proud (30 Years Of Rock And Metal)
+
+Missing: Earthshaker - T-O-K-Y-O (1984)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Earthshaker/1984. T-O-K-Y-O
+
+Missing: Easy Action - Easy Action (1984)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Easy Action/1984. Easy Action
+
+Missing: Eliminator - The Seer (2012)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Eliminator/2012. The Seer
+
+Missing: Elixir - Lethal Potion (1990)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Elixir/1990. Lethal Potion
+
+Missing: Exciter - Violence & Force (1984)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Exciter/1984. Violence & Force
+
+Missing: Exciter - Violence & Force (1984)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Exciter/1984. Violence & Force
+
+Missing: Exodus - Bonded By Blood (1985)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Exodus/1985. Bonded By Blood
+
+Missing: Fact - As A Matter Of... (1984)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Fact/1984. As A Matter Of...
+
+Missing: Fastway - Fastway (1983)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Fastway/1983. Fastway
+
+Missing: Fastway - All Fired Up! (1984)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Fastway/1984. All Fired Up!
+
+Missing: Fastway - Trick Or Treat (Original Music Score) (1986)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Fastway/1986. Trick Or Treat (Original Music Score)
+
+Missing: Fastway - On Target (1988)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Fastway/1988. On Target
+
+Missing: Fist - Back With A Vengeance Vol. 1 (2018)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Fist/2018. Back With A Vengeance Vol. 1
+
+Missing: Fist - Back With A Vengeance Vol. 2 (2018)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Fist/2018. Back With A Vengeance Vol. 2
+
+Missing: Flotsam And Jetsam - Flotzilla (1987)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Flotsam And Jetsam/1987. Flotzilla
+
+Missing: Forsaken Age - Heavy Metal Nightmare (2020)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Forsaken Age/2020. Heavy Metal Nightmare
+
+Missing: Frank Marino - The Power Of Rock And Roll (1981)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Frank Marino/1981. The Power Of Rock And Roll
+
+Missing: Frank Marino; Mahogany Rush - Fourth Degree Burns (1980)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Frank Marino; Mahogany Rush/1980. Fourth Degree Burns
+
+Missing: Frank Soda & The Imps - Frank Soda And The Imps (1980)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Frank Soda & The Imps/1980. Frank Soda And The Imps
+
+Missing: Funeral Horse - Sinister Rites Of The Master (2014)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Funeral Horse/2014. Sinister Rites Of The Master
+
+Missing: Gatekeeper - Grey Maiden (2019)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Gatekeeper/2019. Grey Maiden
+
+Missing: Gaye Bykers On Acid - Stewed To The Gills... (1989)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Gaye Bykers On Acid/1989. Stewed To The Gills...
+
+Missing: Geddes Axe - Aftermath (2016)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Geddes Axe/2016. Aftermath
+
+Missing: Gillan - Glory Road / For Gillan Fans Only (1980)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Gillan/1980. Glory Road - For Gillan Fans Only
+
+Missing: Gillan - Double Trouble (1981)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Gillan/1981. Double Trouble
+
+Missing: Gillan - Future Shock (1981)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Gillan/1981. Future Shock
+
+Missing: Girlschool - Race With The Devil (1980)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Girlschool/1980. Race With The Devil
+
+Missing: Girlschool - Nightmare At Maple Cross (1986)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Girlschool/1986. Nightmare At Maple Cross
+
+Missing: Goat - As You Like (1990)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Goat/1990. As You Like
+
+Missing: Goat - Medication Time (1991)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Goat/1991. Medication Time
+
+Missing: Grand Massive - Sleepwalker / Going Into Red (2013)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Grand Massive/2013. Sleepwalker - Going Into Red
+
+Missing: The Great Kat - Beethoven On Speed (1990)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/The Great Kat/1990. Beethoven On Speed
+
+Missing: Guns N' Roses - Appetite For Destruction (REMASTER) (1987)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Guns N' Roses/1987. Appetite For Destruction (REMASTER)
+
+Missing: Guns N' Roses - Welcome To A Night At The Ritz (2022)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Guns N' Roses/2022. Welcome To A Night At The Ritz
+
+Missing: Gurt - Redwin (2011)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Gurt/2011. Redwin
+
+Missing: Gurt - Horrendosaurus (2014)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Gurt/2014. Horrendosaurus
+
+Missing: Gurt - Skullossus (2017)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Gurt/2017. Skullossus
+
+Missing: Hansen & Friends - XXX (Three Decades In Metal) (2016)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Hansen & Friends/2016. XXX (Three Decades In Metal)
+
+Missing: Hansen & Friends - Thank You Wacken Live (2017)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Hansen & Friends/2017. Thank You Wacken Live
+
+Missing: Haunt - Triumph (2021)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Haunt/2021. Triumph
+
+Missing: Haunt | Seven Sisters - Sea Of Dreams / The Crystal Temple (2019)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Haunt - Seven Sisters/2019. Sea Of Dreams - The Crystal Temple
+
+Missing: Heathen - Breaking The Silence (1987)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Heathen/1987. Breaking The Silence
+
+Missing: Heavy Pettin - Heavy Pettin (1983)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Heavy Pettin/1983. Heavy Pettin
+
+Missing: Hellion - Postcards From The Asylum (1988)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Hellion/1988. Postcards From The Asylum
+
+Missing: Helloween - Helloween (1985)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Helloween/1985. Helloween
+
+Missing: Helloween - Dr. Stein (1988)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Helloween/1988. Dr. Stein
+
+Missing: Helloween - Live In The UK (1989)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Helloween/1989. Live In The UK
+
+Missing: High Spirits - High Spirits (2006)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/High Spirits/2006. High Spirits
+
+Missing: High Spirits - Let's Rock / Running Home (2010)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/High Spirits/2010. Let's Rock - Running Home
+
+Missing: High Spirits - Escape (2017)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/High Spirits/2017. Escape
+
+Missing: Hobbs Angel Of Death - Hobbs' Satans Crusade (2017)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Hobbs Angel Of Death/2017. Hobbs' Satans Crusade
+
+Missing: Holocaust - Heavy Metal Mania (1980)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Holocaust/1980. Heavy Metal Mania
+
+Missing: Holy Terror - Live Terror (2017)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Holy Terror/2017. Live Terror
+
+Missing: Inhuman Nature; Road Mutant - Inhuman Nature/Road Mutant Split (2021)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Inhuman Nature; Road Mutant/2021. Inhuman Nature-Road Mutant Split
+
+Missing: Insurgency - Militant Death Cult (2017)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Insurgency/2017. Militant Death Cult
+
+Missing: Intöxicated - Rock 'n Roll Hellpatröl (2013)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Intöxicated/2013. Rock 'n Roll Hellpatröl
+
+Missing: Iron Kingdom - Unleashed At The Kraken (2014)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Iron Kingdom/2014. Unleashed At The Kraken
+
+Missing: Iron Maiden - Running Free (1980)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Iron Maiden/1980. Running Free
+
+Missing: Iron Maiden - Women In Uniform (1980)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Iron Maiden/1980. Women In Uniform
+
+Missing: Iron Maiden - Women In Uniform (1980)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Iron Maiden/1980. Women In Uniform
+
+Missing: Iron Maiden - Maiden Japan (1981)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Iron Maiden/1981. Maiden Japan
+
+Missing: Iron Maiden - Women In Uniform (1981)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Iron Maiden/1981. Women In Uniform
+
+Missing: Iron Maiden - The Number Of The Beast / Beast Over Hammersmith (1982)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Iron Maiden/1982. The Number Of The Beast - Beast Over Hammersmith
+
+Missing: Iron Maiden - The Trooper (1983)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Iron Maiden/1983. The Trooper
+
+Missing: Iron Maiden - 2 Minutes To Midnight (1984)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Iron Maiden/1984. 2 Minutes To Midnight
+
+Missing: Iron Maiden - 2 Minutes To Midnight (1984)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Iron Maiden/1984. 2 Minutes To Midnight
+
+Missing: Iron Maiden - Aces High (1984)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Iron Maiden/1984. Aces High
+
+Missing: Iron Maiden - Live!! + One (1984)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Iron Maiden/1984. Live!! + One
+
+Missing: Iron Maiden - Run To The Hills (Live) (1985)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Iron Maiden/1985. Run To The Hills (Live)
+
+Missing: Iron Maiden - Running Free (1985)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Iron Maiden/1985. Running Free
+
+Missing: Iron Maiden - Talking To Iron Maiden 1 of 2 (1985)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Iron Maiden/1985. Talking To Iron Maiden 1 of 2
+
+Missing: Iron Maiden - Talking To Iron Maiden 2 of 2 (1985)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Iron Maiden/1985. Talking To Iron Maiden 2 of 2
+
+Missing: Iron Maiden - Stranger In A Strange Land (1986)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Iron Maiden/1986. Stranger In A Strange Land
+
+Missing: Iron Maiden - Wasted Years (1986)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Iron Maiden/1986. Wasted Years
+
+Missing: Iron Maiden - Interview With Iron Maiden Steve Harris (1987)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Iron Maiden/1987. Interview With Iron Maiden Steve Harris
+
+Missing: Iron Maiden - Can I Play With Madness (1988)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Iron Maiden/1988. Can I Play With Madness
+
+Missing: Iron Maiden - Can I Play With Madness (1988)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Iron Maiden/1988. Can I Play With Madness
+
+Missing: Iron Maiden - Can I Play With Madness (1988)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Iron Maiden/1988. Can I Play With Madness
+
+Missing: Iron Maiden - Infinite Dreams (1989)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Iron Maiden/1989. Infinite Dreams
+
+Missing: Iron Maiden - Be Quick Or Be Dead (1992)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Iron Maiden/1992. Be Quick Or Be Dead
+
+Missing: Iron Maiden - Rock In Rio (2002)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Iron Maiden/2002. Rock In Rio
+
+Missing: Iron Maiden - Somewhere Back In Time (The Best Of: 1980-1989) (2008)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Iron Maiden/2008. Somewhere Back In Time (The Best Of- 1980-1989)
+
+Missing: Iron Maiden - Flight 666 - The Original Soundtrack (2009)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Iron Maiden/2009. Flight 666 - The Original Soundtrack
+
+Missing: Iron Maiden - From Fear To Eternity - The Best Of 1990-2010 (2011)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Iron Maiden/2011. From Fear To Eternity - The Best Of 1990-2010
+
+Missing: Iron Maiden - Maiden England '88 (2013)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Iron Maiden/2013. Maiden England '88
+
+Missing: Iron Maiden - Tel Aviv 1995 (2013)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Iron Maiden/2013. Tel Aviv 1995
+
+Missing: Iron Maiden - Killer Live (2015)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Iron Maiden/2015. Killer Live
+
+Missing: Iron Maiden - The Fugitive (2018)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Iron Maiden/2018. The Fugitive
+
+Missing: Iron Maiden - The Soundhouse Tapes EP And More Rare Early Tracks (December 1978 - April 1980) (2019)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Iron Maiden/2019. The Soundhouse Tapes EP And More Rare Early Tracks (December 1978 - April 1980)
+
+Missing: Iron Maiden - Nights Of The Dead, Legacy Of The Beast: Live In Mexico City (2020)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Iron Maiden/2020. Nights Of The Dead, Legacy Of The Beast- Live In Mexico City
+
+Missing: Iron Maiden - From Here To Mexico (2022)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Iron Maiden/2022. From Here To Mexico
+
+Missing: Iron Maiden - Killers United '81 (2022)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Iron Maiden/2022. Killers United '81
+
+Missing: Iron Spell - Heavy Metal Witchcraft (2014)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Iron Spell/2014. Heavy Metal Witchcraft
+
+Missing: Iron Void - Excalibur (2018)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Iron Void/2018. Excalibur
+
+Missing: Johnny Touch; Stryker - Possessed By The Heavy Metal Embrace (2012)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Johnny Touch; Stryker/2012. Possessed By The Heavy Metal Embrace
+
+Missing: Judas Priest - Sin After Sin (1977)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Judas Priest/1977. Sin After Sin
+
+Missing: Judas Priest - Take On The World (1978)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Judas Priest/1978. Take On The World
+
+Missing: Judas Priest - Unleashed In The East (Live In Japan) (1979)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Judas Priest/1979. Unleashed In The East (Live In Japan)
+
+Missing: Judas Priest - British Steel (1980)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Judas Priest/1980. British Steel
+
+Missing: Judas Priest - British Steel (1980)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Judas Priest/1980. British Steel
+
+Missing: Judas Priest - Living After Midnight (1980)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Judas Priest/1980. Living After Midnight
+
+Missing: Judas Priest - Defenders Of The Faith (1984)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Judas Priest/1984. Defenders Of The Faith
+
+Missing: Judas Priest - Turbo (1986)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Judas Priest/1986. Turbo
+
+Missing: Judas Priest - Painkiller (1990)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Judas Priest/1990. Painkiller
+
+Missing: Judas Priest - Angel Of Retribution (2005)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Judas Priest/2005. Angel Of Retribution
+
+Missing: Judas Priest - Invincible Shield (2024)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Judas Priest/2024. Invincible Shield
+
+Missing: Kiss - Crazy Crazy Nights (1987)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Kiss/1987. Crazy Crazy Nights
+
+Missing: KK's Priest - Sermons Of The Sinner (2021)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/KK's Priest/2021. Sermons Of The Sinner
+
+Missing: Last Crack - Sinister Funkhouse #17 (1989)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Last Crack/1989. Sinister Funkhouse #17
+
+Missing: Lawnmower Deth - Ooh Crikey It's... (1990)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Lawnmower Deth/1990. Ooh Crikey It's...
+
+Missing: Lawnmower Deth; Metal Duck - Mower Liberation Front / Quack Em All (1989)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Lawnmower Deth; Metal Duck/1989. Mower Liberation Front - Quack Em All
+
+Missing: Love/Hate - Blackout In The Red Room (1990)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Love-Hate/1990. Blackout In The Red Room
+
+Missing: Lynyrd Skynyrd - Street Survivors (1977)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Lynyrd Skynyrd/1977. Street Survivors
+
+Missing: M-80 - M80 (1985)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/M-80/1985. M80
+
+Missing: MacAlpine-Aldridge-Rock-Sarzo - Project: Driver (1987)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/MacAlpine-Aldridge-Rock-Sarzo/1987. Project- Driver
+
+Missing: Madhouse - First Damage (1988)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Madhouse/1988. First Damage
+
+Missing: Magnum - On A Storyteller's Night (1985)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Magnum/1985. On A Storyteller's Night
+
+Missing: Magnum - Anthology (1986)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Magnum/1986. Anthology
+
+Missing: Magnum - Goodnight L.A. (1990)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Magnum/1990. Goodnight L.A.
+
+Missing: Maltese Falcon - Metal Rush (1984)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Maltese Falcon/1984. Metal Rush
+
+Missing: Manowar - All Men Play On 10 (1984)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Manowar/1984. All Men Play On 10
+
+Missing: Massive - Full Throttle (2014)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Massive/2014. Full Throttle
+
+Missing: McAuley Schenker Group - Perfect Timing (1987)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/McAuley Schenker Group/1987. Perfect Timing
+
+Missing: McAuley Schenker Group - Save Yourself (1989)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/McAuley Schenker Group/1989. Save Yourself
+
+Missing: Meat Loaf - Bat Out Of Hell (1977)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Meat Loaf/1977. Bat Out Of Hell
+
+Missing: Megadeth - Killing Is My Business... And Business Is Good! (1985)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Megadeth/1985. Killing Is My Business... And Business Is Good!
+
+Missing: Megadeth - Peace Sells... But Who's Buying? (1986)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Megadeth/1986. Peace Sells... But Who's Buying-
+
+Missing: Megadeth - Anarchy In The U.K. (1988)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Megadeth/1988. Anarchy In The U.K.
+
+Missing: Megadeth - So Far, So Good... So What! (1988)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Megadeth/1988. So Far, So Good... So What!
+
+Missing: Megadeth - Skin O' My Teeth (1992)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Megadeth/1992. Skin O' My Teeth
+
+Missing: Megadeth - Skin O' My Teeth (1992)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Megadeth/1992. Skin O' My Teeth
+
+Missing: Metal Allegiance - Volume II: Power Drunk Majesty (2018)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Metal Allegiance/2018. Volume II- Power Drunk Majesty
+
+Missing: Metal Church - Live 1986 (1998)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Metal Church/1998. Live 1986
+
+Missing: Metal Inquisitor - Euthanasia By Fire (2013)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Metal Inquisitor/2013. Euthanasia By Fire
+
+Missing: Metallica - Kill 'em All (1983)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Metallica/1983. Kill 'em All
+
+Missing: Metallica - Kill 'em All (1983)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Metallica/1983. Kill 'em All
+
+Missing: Metallica - The $5.98 E.P. - Garage Days Re-Revisited (1987)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Metallica/1987. The $5.98 E.P. - Garage Days Re-Revisited
+
+Missing: Metallica - ...And Justice For All (1988)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Metallica/1988. ...And Justice For All
+
+Missing: Metallica - Live At The Hammersmith Odeon, London September 21th 1986 (2017)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Metallica/2017. Live At The Hammersmith Odeon, London September 21th 1986
+
+Missing: Metallica - So What???!!! (2021)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Metallica/2021. So What---!!!
+
+Missing: M.O.D. - Surfin' M.O.D. (1988)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/M.O.D./1988. Surfin' M.O.D.
+
+Missing: Michael Schenker - Rock Machine (2020)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Michael Schenker/2020. Rock Machine
+
+Missing: The Michael Schenker Group - The Michael Schenker Group (1980)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/The Michael Schenker Group/1980. The Michael Schenker Group
+
+Missing: The Michael Schenker Group - The Michael Schenker Group (1980)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/The Michael Schenker Group/1980. The Michael Schenker Group
+
+Missing: The Michael Schenker Group - MSG (1981)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/The Michael Schenker Group/1981. MSG
+
+Missing: The Michael Schenker Group - One Night At Budokan (1981)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/The Michael Schenker Group/1981. One Night At Budokan
+
+Missing: The Michael Schenker Group - Assault Attack (1982)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/The Michael Schenker Group/1982. Assault Attack
+
+Missing: The Michael Schenker Group - Built To Destroy (1983)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/The Michael Schenker Group/1983. Built To Destroy
+
+Missing: The Michael Schenker Group - Immortal (2021)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/The Michael Schenker Group/2021. Immortal
+
+Missing: The Michael Schenker Group - Universal (2022)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/The Michael Schenker Group/2022. Universal
+
+Missing: Molly Hatchet - Fourth Degree Burns (1980)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Molly Hatchet/1980. Fourth Degree Burns
+
+Missing: Mötley Crüe - Too Fast For Love (1982)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Mötley Crüe/1982. Too Fast For Love
+
+Missing: Mötley Crüe - Girls Girls Girls (1987)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Mötley Crüe/1987. Girls Girls Girls
+
+Missing: Motörhead - On Parole (1979)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Motörhead/1979. On Parole
+
+Missing: Motörhead - The Golden Years - Live Ep (1980)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Motörhead/1980. The Golden Years - Live Ep
+
+Missing: Motörhead; Girlschool - St. Valentine's Day Massacre (1981)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Motörhead; Girlschool/1981. St. Valentine's Day Massacre
+
+Missing: Mr. Bungle - The Night They Came Home (2021)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Mr. Bungle/2021. The Night They Came Home
+
+Missing: Mythra - Death & Destiny (2019)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Mythra/2019. Death & Destiny
+
+Missing: Night - Night (2013)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Night/2013. Night
+
+Missing: Night Demon - Night Demon (2013)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Night Demon/2013. Night Demon
+
+Missing: Night Demon - Year Of The Demon (2022)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Night Demon/2022. Year Of The Demon
+
+Missing: Nuclear Assault - Brain Death (1986)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Nuclear Assault/1986. Brain Death
+
+Missing: Nuclear Assault - Good Times, Bad Times (1988)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Nuclear Assault/1988. Good Times, Bad Times
+
+Missing: Nuclear Assault - Live At The Hammersmith Odeon (2011)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Nuclear Assault/2011. Live At The Hammersmith Odeon
+
+Missing: Oath Sc - Legion (2019)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Oath Sc/2019. Legion
+
+Missing: Oath Sc - Computer Warrior (2021)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Oath Sc/2021. Computer Warrior
+
+Missing: October 31 - Meet Thy Maker (1999)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/October 31/1999. Meet Thy Maker
+
+Missing: ÖfÖ Am - The Beast Within: A Journey In The Life Of Öctaman (2011)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/ÖfÖ Am/2011. The Beast Within- A Journey In The Life Of Öctaman
+
+Missing: Onslaught - Onslaught Speak! (1989)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Onslaught/1989. Onslaught Speak!
+
+Missing: Outlaw - Marauders (2018)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Outlaw/2018. Marauders
+
+Missing: Overkill - !!!Fuck You!!! (1987)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Overkill/1987. !!!Fuck You!!!
+
+Missing: Overkill - W.F.O. (1994)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Overkill/1994. W.F.O.
+
+Missing: Overkill - Wrecking Everything (Live) (2002)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Overkill/2002. Wrecking Everything (Live)
+
+Missing: Paradox - Product Of Imagination (1987)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Paradox/1987. Product Of Imagination
+
+Missing: Paul Di'anno's Battlezone - Fighting Back (1986)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Paul Di'anno's Battlezone/1986. Fighting Back
+
+Missing: Phantom Spell - Immortal´s Requiem (2022)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Phantom Spell/2022. Immortal´s Requiem
+
+Missing: Phil Campbell & The Bastard Sons - Kings Of The Asylum (2023)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Phil Campbell & The Bastard Sons/2023. Kings Of The Asylum
+
+Missing: RAM | Portrait - Under Command (2014)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/RAM - Portrait/2014. Under Command
+
+Missing: Pounder - Breaking The World (2021)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Pounder/2021. Breaking The World
+
+Missing: Q5 - Steel The Light (1985)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Q5/1985. Steel The Light
+
+Missing: Q5 - When The Mirror Cracks (1986)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Q5/1986. When The Mirror Cracks
+
+Missing: Queen - A Night At The Opera (1975)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Queen/1975. A Night At The Opera
+
+Missing: Queen - Hot Space (1982)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Queen/1982. Hot Space
+
+Missing: Queen - Radio Ga Ga (1984)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Queen/1984. Radio Ga Ga
+
+Missing: Queensrÿche - Best I Can (1991)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Queensrÿche/1991. Best I Can
+
+Missing: Quiet Riot - Metal Health (1983)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Quiet Riot/1983. Metal Health
+
+Missing: The Quireboys - A Bit Of What You Fancy (1990)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/The Quireboys/1990. A Bit Of What You Fancy
+
+Missing: Rainbow - Rainbow Rising (1976)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Rainbow/1976. Rainbow Rising
+
+Missing: RAM - Sudden Impact (2003)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/RAM/2003. Sudden Impact
+
+Missing: Ratt - Ratt (1983)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Ratt/1983. Ratt
+
+Missing: Raven - Crash Bang Wallop (1982)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Raven/1982. Crash Bang Wallop
+
+Missing: Raven - Mad (1986)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Raven/1986. Mad
+
+Missing: Raven - Screaming Murder Death From Above: Live In Aalborg (2019)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Raven/2019. Screaming Murder Death From Above- Live In Aalborg
+
+Missing: Raven - Leave 'em Bleeding (2022)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Raven/2022. Leave 'em Bleeding
+
+Missing: Re-Animator - Deny Reality (1989)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Re-Animator/1989. Deny Reality
+
+Missing: The Rods - The Rods (1981)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/The Rods/1981. The Rods
+
+Missing: The Rods - Too Hot To Stop (1982)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/The Rods/1982. Too Hot To Stop
+
+Missing: The Rods - Wild Dogs (1982)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/The Rods/1982. Wild Dogs
+
+Missing: The Rods - Live (1983)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/The Rods/1983. Live
+
+Missing: The Rods - Let Them Eat Metal (1984)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/The Rods/1984. Let Them Eat Metal
+
+Missing: The Rods - Heavier Than Thou (1987)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/The Rods/1987. Heavier Than Thou
+
+Missing: Royal Blood - Royal Blood (2014)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Royal Blood/2014. Royal Blood
+
+Missing: The Royal Court Of China - Geared And Primed (1989)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/The Royal Court Of China/1989. Geared And Primed
+
+Missing: Sacred Reich - Surf Nicaragua (1988)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Sacred Reich/1988. Surf Nicaragua
+
+Missing: Sacrilege B.C. - Too Cool To Pray (1988)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Sacrilege B.C./1988. Too Cool To Pray
+
+Missing: Saint - Time's End (1986)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Saint/1986. Time's End
+
+Missing: Samson - Losing My Grip (1982)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Samson/1982. Losing My Grip
+
+Missing: Samson - Red Skies (1983)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Samson/1983. Red Skies
+
+Missing: Samson - Last Rites (1984)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Samson/1984. Last Rites
+
+Missing: Saracen - Heroes, Saints & Fools (1981)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Saracen/1981. Heroes, Saints & Fools
+
+Missing: Satan's Hallow - Satan's Hallow (2017)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Satan's Hallow/2017. Satan's Hallow
+
+Missing: Savage Grace - Master Of Disguise (1985)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Savage Grace/1985. Master Of Disguise
+
+Missing: Savatage - The Dungeons Are Calling (1985)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Savatage/1985. The Dungeons Are Calling
+
+Missing: Saxon - And The Bands Played On (1981)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Saxon/1981. And The Bands Played On
+
+Missing: Saxon - Never Surrender (1981)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Saxon/1981. Never Surrender
+
+Missing: Saxon - The Eagle Has Landed (Live) (1982)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Saxon/1982. The Eagle Has Landed (Live)
+
+Missing: Saxon - Strong Arm Metal (1984)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Saxon/1984. Strong Arm Metal
+
+Missing: Saxon - Back On The Streets (1985)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Saxon/1985. Back On The Streets
+
+Missing: Saxon - Northern Lady (1986)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Saxon/1986. Northern Lady
+
+Missing: Saxon - Rock 'n' Roll Gypsy (1986)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Saxon/1986. Rock 'n' Roll Gypsy
+
+Missing: Saxon - Rock N' Roll Gypsies (1989)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Saxon/1989. Rock N' Roll Gypsies
+
+Missing: Saxon - The Dogs Of War Tour, 1995 (1996)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Saxon/1996. The Dogs Of War Tour, 1995
+
+Missing: Saxon - A Night Out With the Boys, 2005 (2006)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Saxon/2006. A Night Out With the Boys, 2005
+
+Missing: Saxon - The Lionheart Tour, 2004 (2006)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Saxon/2006. The Lionheart Tour, 2004
+
+Missing: Saxon - Rock Sound Festival, 2006 (2007)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Saxon/2007. Rock Sound Festival, 2006
+
+Missing: Saxon - 10 Years Of Denim And Leather - Live 1990 (2017)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Saxon/2017. 10 Years Of Denim And Leather - Live 1990
+
+Missing: Saxon - Thunderbolt (2018)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Saxon/2018. Thunderbolt
+
+Missing: Scanner - Terminal Earth (1990)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Scanner/1990. Terminal Earth
+
+Missing: Seven Sisters - Shadow Of A Fallen Star Pt.1 (2021)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Seven Sisters/2021. Shadow Of A Fallen Star Pt.1
+
+Missing: Silver Stars - Rape Noise (1981)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Silver Stars/1981. Rape Noise
+
+Missing: Sixx:A.M. - Prayers For The Blessed (2016)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Sixx-A.M./2016. Prayers For The Blessed
+
+Missing: Sixx:A.M. - Prayers For The Damned (2016)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Sixx-A.M./2016. Prayers For The Damned
+
+Missing: Substratum | Skelator - Battle For The Emerald City (2017)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Substratum - Skelator/2017. Battle For The Emerald City
+
+Missing: Slade - Merry X'mas Everybody (1973)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Slade/1973. Merry X'mas Everybody
+
+Missing: Slade - Run Runaway (1984)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Slade/1984. Run Runaway
+
+Missing: Slammer - The Work Of Idle Hands... (1989)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Slammer/1989. The Work Of Idle Hands...
+
+Missing: Slayer - The Repentless Killogy (Live At The Forum In Inglewood, Ca) (2019)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Slayer/2019. The Repentless Killogy (Live At The Forum In Inglewood, Ca)
+
+Missing: Sleep - Sleep's Holy Mountain (1992)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Sleep/1992. Sleep's Holy Mountain
+
+Missing: Sleeze Beez - Screwed Blued & Tattooed (1990)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Sleeze Beez/1990. Screwed Blued & Tattooed
+
+Missing: Smith / Kotzen - Smith / Kotzen (2021)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Smith - Kotzen/2021. Smith - Kotzen
+
+Missing: Sonick Plague - What's The Purpose (1988)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Sonick Plague/1988. What's The Purpose
+
+Missing: Spellbound - Rockin' Reckless (1985)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Spellbound/1985. Rockin' Reckless
+
+Missing: Stallion - Mounting The World (2013)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Stallion/2013. Mounting The World
+
+Missing: Status Quo - Marguerita Time (1984)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Status Quo/1984. Marguerita Time
+
+Missing: Steel Inferno - And The Earth Stood Still (2020)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Steel Inferno/2020. And The Earth Stood Still
+
+Missing: The Sterling Cooke Force - Full Force (1984)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/The Sterling Cooke Force/1984. Full Force
+
+Missing: Suicidal Tendencies - Suicidal Tendencies (1983)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Suicidal Tendencies/1983. Suicidal Tendencies
+
+Missing: Suicidal Tendencies - How Will I Laugh Tomorrow... When I Can't Even Smile Today (1988)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Suicidal Tendencies/1988. How Will I Laugh Tomorrow... When I Can't Even Smile Today
+
+Missing: Suicidal Tendencies - Controlled By Hatred / Feel Like Shit...Deja-Vu (1989)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Suicidal Tendencies/1989. Controlled By Hatred - Feel Like Shit...Deja-Vu
+
+Missing: Surgin' - When Midnight Comes (1985)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Surgin'/1985. When Midnight Comes
+
+Missing: Tank - Honour And Blood (1984)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Tank/1984. Honour And Blood
+
+Missing: Tank - Armour Plated (1985)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Tank/1985. Armour Plated
+
+Missing: Tank - War Nation (2012)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Tank/2012. War Nation
+
+Missing: Tankard - Chemical Invasion (1987)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Tankard/1987. Chemical Invasion
+
+Missing: Tankard | Tankwart - The Tankard (1995)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Tankard - Tankwart/1995. The Tankard
+
+Missing: Tantrum - Melt It Down (2019)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Tantrum/2019. Melt It Down
+
+Missing: Taramis - Queen Of Thieves (1988)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Taramis/1988. Queen Of Thieves
+
+Missing: Ted Nugent - Fourth Degree Burns (1980)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Ted Nugent/1980. Fourth Degree Burns
+
+Missing: The Temperance Movement - A Deeper Cut (2018)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/The Temperance Movement/2018. A Deeper Cut
+
+Missing: Testament - Live At Eindhoven (1987)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Testament/1987. Live At Eindhoven
+
+Missing: Testament - Live At Eindhoven (2018)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Testament/2018. Live At Eindhoven
+
+Missing: Tigertailz - Heaven (1990)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Tigertailz/1990. Heaven
+
+Missing: Tobruk - Falling (1985)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Tobruk/1985. Falling
+
+Missing: Trust - Repression (1981)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Trust/1981. Repression
+
+Missing: Trust - Repression (1981)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Trust/1981. Repression
+
+Missing: Twelfth Night - Art & Illusion (1984)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Twelfth Night/1984. Art & Illusion
+
+Missing: Twisted Sister - Ruff Cutts (1982)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Twisted Sister/1982. Ruff Cutts
+
+Missing: Twisted Sister - Live At The Marquee 1983 (2011)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Twisted Sister/2011. Live At The Marquee 1983
+
+Missing: Tygers Of Pan Tang - Euthanasia (1980)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Tygers Of Pan Tang/1980. Euthanasia
+
+Missing: Tygers Of Pan Tang - Hellbound (1981)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Tygers Of Pan Tang/1981. Hellbound
+
+Missing: Tygers Of Pan Tang - The Story So Far (1981)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Tygers Of Pan Tang/1981. The Story So Far
+
+Missing: Tyrant's Reign - Fragments In Time (2004)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Tyrant's Reign/2004. Fragments In Time
+
+Missing: U.D.O. - Animal House (1987)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/U.D.O./1987. Animal House
+
+Missing: U.D.O. - Faceless World (1990)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/U.D.O./1990. Faceless World
+
+Missing: Unisonic - For The Kingdom (2014)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Unisonic/2014. For The Kingdom
+
+Missing: Urghpolice - Urgh! (1987)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Urghpolice/1987. Urgh!
+
+Missing: Vardis - 100 M.P.H. (1980)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Vardis/1980. 100 M.P.H.
+
+Missing: Vardis - Let's Go (1980)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Vardis/1980. Let's Go
+
+Missing: Vardis - Too Many People (1980)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Vardis/1980. Too Many People
+
+Missing: Various - The Heavy Metal Album (1979)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Various/1979. The Heavy Metal Album
+
+Missing: Various - Axe Attack (1980)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Various/1980. Axe Attack
+
+Missing: Various - Metal Explosion From The Friday Rock Show (1980)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Various/1980. Metal Explosion From The Friday Rock Show
+
+Missing: Various - Metal For Muthas Volume II (1980)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Various/1980. Metal For Muthas Volume II
+
+Missing: Various - Monsters Of Rock (1980)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Various/1980. Monsters Of Rock
+
+Missing: Various - Muthas Pride (1980)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Various/1980. Muthas Pride
+
+Missing: Various - Precious Metal (1980)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Various/1980. Precious Metal
+
+Missing: Various - Axe Attack Vol II (1981)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Various/1981. Axe Attack Vol II
+
+Missing: Various - The Friday Rock Show (1981)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Various/1981. The Friday Rock Show
+
+Missing: Various - Heavy Metal Thunder (1982)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Various/1982. Heavy Metal Thunder
+
+Missing: Various - Metal Maniaxe (1982)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Various/1982. Metal Maniaxe
+
+Missing: Various - Hell On Earth (1983)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Various/1983. Hell On Earth
+
+Missing: Various - Hell Comes To Your House (1984)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Various/1984. Hell Comes To Your House
+
+Missing: Various - Striktly For Konnoisseurs (1984)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Various/1984. Striktly For Konnoisseurs
+
+Missing: Various - Metal Concussion (1985)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Various/1985. Metal Concussion
+
+Missing: Various - Welcome To The Metal Zone (1985)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Various/1985. Welcome To The Metal Zone
+
+Missing: Various - Mad Trax II - Beyond Metal Zone (1986)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Various/1986. Mad Trax II - Beyond Metal Zone
+
+Missing: Various - Metal Killers Kollection Volume II (1986)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Various/1986. Metal Killers Kollection Volume II
+
+Missing: Various - Nightmare On Carnaby Street (1986)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Various/1986. Nightmare On Carnaby Street
+
+Missing: Various - The Singles Album (1986)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Various/1986. The Singles Album
+
+Missing: Various - The 2nd Wave Of New British Metal 1987 (1987)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Various/1987. The 2nd Wave Of New British Metal 1987
+
+Missing: Various - The Bailey Brothers Present The Vinyl Frontier (1987)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Various/1987. The Bailey Brothers Present The Vinyl Frontier
+
+Missing: Various - California Metal (1987)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Various/1987. California Metal
+
+Missing: Various - Sounds ∙ Waves 1 (1988)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Various/1988. Sounds ∙ Waves 1
+
+Missing: Various - Stars On Thrash (1988)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Various/1988. Stars On Thrash
+
+Missing: Various - Guitar Masters (1989)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Various/1989. Guitar Masters
+
+Missing: Various - Metal Hammer Heavy Xmas (1989)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Various/1989. Metal Hammer Heavy Xmas
+
+Missing: Various - Metal Hammer's Best Of British Steel (1989)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Various/1989. Metal Hammer's Best Of British Steel
+
+Missing: Various - A Taste Of Armageddon (1989)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Various/1989. A Taste Of Armageddon
+
+Missing: Various - Metal Hammer - Free Four Track Ep (1990)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Various/1990. Metal Hammer - Free Four Track Ep
+
+Missing: Various - British Steel (2017)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Various/2017. British Steel
+
+Missing: Various - Scrap Metal: Volume 1 (Excavated Heavy Metal From The Era Of Excess) (2021)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Various/2021. Scrap Metal- Volume 1 (Excavated Heavy Metal From The Era Of Excess)
+
+Missing: Vektor - Outer Isolation (2012)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Vektor/2012. Outer Isolation
+
+Missing: Velvetbomb - Velvetbomb (2016)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Velvetbomb/2016. Velvetbomb
+
+Missing: Velvetbomb - The Land Of Doom & Dread (2018)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Velvetbomb/2018. The Land Of Doom & Dread
+
+Missing: Vendetta - Go And Live......Stay And Die (1987)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Vendetta/1987. Go And Live......Stay And Die
+
+Missing: Venom - Sons Of Satan - Rare And Unreleased (2020)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Venom/2020. Sons Of Satan - Rare And Unreleased
+
+Missing: Vic Vergat - Down To The Bone (1981)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Vic Vergat/1981. Down To The Bone
+
+Missing: Vindicator - There Will Be Blood (2012)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Vindicator/2012. There Will Be Blood
+
+Missing: Vixen - Love Made Me (1989)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Vixen/1989. Love Made Me
+
+Missing: Vow Wow - Cyclone (1986)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Vow Wow/1986. Cyclone
+
+Missing: Vow Wow - Live (1987)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Vow Wow/1987. Live
+
+Missing: W.A.S.P. - W.A.S.P. (1984)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/W.A.S.P./1984. W.A.S.P.
+
+Missing: W.A.S.P. - The Last Command (1985)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/W.A.S.P./1985. The Last Command
+
+Missing: W.A.S.P. - 95-Nasty (1986)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/W.A.S.P./1986. 95-Nasty
+
+Missing: W.A.S.P. - Inside The Electric Circus (1986)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/W.A.S.P./1986. Inside The Electric Circus
+
+Missing: W.A.S.P. - I Don't Need No Doctor (1987)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/W.A.S.P./1987. I Don't Need No Doctor
+
+Missing: W.A.S.P. - Live... In The Raw (1987)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/W.A.S.P./1987. Live... In The Raw
+
+Missing: W.A.S.P. - Scream Until You Like It (Theme From 'ghoulies Ii') (1987)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/W.A.S.P./1987. Scream Until You Like It (Theme From 'ghoulies Ii')
+
+Missing: W.A.S.P. - Live Animal (F**k Like A Beast) (1988)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/W.A.S.P./1988. Live Animal (F--k Like A Beast)
+
+Missing: W.A.S.P. - Mean Man (1989)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/W.A.S.P./1989. Mean Man
+
+Missing: W.A.S.P. - The Headless Children (1989)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/W.A.S.P./1989. The Headless Children
+
+Missing: W.A.S.P. - I Am One (1992)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/W.A.S.P./1992. I Am One
+
+Missing: W.A.S.P. - The Sting (2000)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/W.A.S.P./2000. The Sting
+
+Missing: Warfare - A Conflict Of Hatred (1988)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Warfare/1988. A Conflict Of Hatred
+
+Missing: Warfare - Noise, Noise, Noise (The Lost Demos) (2015)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Warfare/2015. Noise, Noise, Noise (The Lost Demos)
+
+Missing: Warp Drive - Gimme Gimme (1989)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Warp Drive/1989. Gimme Gimme
+
+Missing: Warrant - Dirty Rotten Filthy Stinking Rich (1989)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Warrant/1989. Dirty Rotten Filthy Stinking Rich
+
+Missing: Waysted - Black & Blue (1986)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Waysted/1986. Black & Blue
+
+Missing: Wendy O. Williams - Wow (1984)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Wendy O. Williams/1984. Wow
+
+Missing: White Wizzard - High Speed GTO (2009)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/White Wizzard/2009. High Speed GTO
+
+Missing: Wildfire - Summer Lightning (1984)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Wildfire/1984. Summer Lightning
+
+Missing: Witchfynde - Lords Of Sin & Anthems (1984)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Witchfynde/1984. Lords Of Sin & Anthems
+
+Missing: Wolf - Edge Of The World (1984)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Wolf/1984. Edge Of The World
+
+Missing: Wrathchild - Stakk Attakk (1984)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Wrathchild/1984. Stakk Attakk
+
+Missing: Wrathchild - Trash Queens (1985)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Wrathchild/1985. Trash Queens
+
+Missing: Wrathchild - The Biz Suxx (But We Don't Care) (1988)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Wrathchild/1988. The Biz Suxx (But We Don't Care)
+
+Missing: Wrathchild - Delirium (1989)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Wrathchild/1989. Delirium
+
+Missing: Wytch Hazel - II: Sojourn (2018)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Wytch Hazel/2018. II- Sojourn
+
+Missing: Wytch Hazel - IV: Sacrament (2023)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Wytch Hazel/2023. IV- Sacrament
+
+Missing: Yngwie J. Malmsteen - Trilogy (1986)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Yngwie J. Malmsteen/1986. Trilogy
+
+Missing: Yngwie J. Malmsteen - Eclipse (1990)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Yngwie J. Malmsteen/1990. Eclipse
+
+Missing: Yngwie J. Malmsteen's Rising Force - Rising Force (1984)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Yngwie J. Malmsteen's Rising Force/1984. Rising Force
+
+Missing: Yngwie J. Malmsteen's Rising Force - Marching Out (1985)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Yngwie J. Malmsteen's Rising Force/1985. Marching Out
+
+Missing: Yngwie J. Malmsteen's Rising Force - Odyssey (1988)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Yngwie J. Malmsteen's Rising Force/1988. Odyssey
+
+Missing: Yngwie J. Malmsteen's Rising Force - Trial By Fire - Live In Leningrad (1989)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Yngwie J. Malmsteen's Rising Force/1989. Trial By Fire - Live In Leningrad
+
+Missing: Zed Yago - From Over Yonder (1988)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Zed Yago/1988. From Over Yonder
+
+Missing: Zed Yago - Pilgrimage (1989)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Zed Yago/1989. Pilgrimage
+
+Missing: Zemial - Nykta (2013)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Zemial/2013. Nykta
+
+Missing: Zodiac Mindwarp And The Love Reaction - Wild Child (1985)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Zodiac Mindwarp And The Love Reaction/1985. Wild Child
+
+Missing: Zodiac Mindwarp And The Love Reaction - Wild Child (1985)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Zodiac Mindwarp And The Love Reaction/1985. Wild Child
+
+Missing: Zodiac Mindwarp And The Love Reaction - High Priest Of Love (1986)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Zodiac Mindwarp And The Love Reaction/1986. High Priest Of Love
+
+Missing: Zodiac Mindwarp And The Love Reaction - Backseat Education (1987)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Zodiac Mindwarp And The Love Reaction/1987. Backseat Education
+
+Missing: Zodiac Mindwarp And The Love Reaction - Prime Mover (1987)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Zodiac Mindwarp And The Love Reaction/1987. Prime Mover
+
+Missing: Zodiac Mindwarp And The Love Reaction - Tattooed Beat Messiah (1988)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Zodiac Mindwarp And The Love Reaction/1988. Tattooed Beat Messiah
+
+Missing: Чёрный Кофе - Вольному - Воля (1990)
+  Expected path: /media/andy/VinylRipsAndBandcamp/Metal/Чёрный Кофе/1990. Вольному - Воля
+
