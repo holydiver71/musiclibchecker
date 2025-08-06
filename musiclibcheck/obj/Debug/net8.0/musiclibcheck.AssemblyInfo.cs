@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("musiclibcheck")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f63144e600a86ecf00fb3016f209a0b0d2c33dbe")]
 [assembly: System.Reflection.AssemblyProductAttribute("musiclibcheck")]
 [assembly: System.Reflection.AssemblyTitleAttribute("musiclibcheck")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

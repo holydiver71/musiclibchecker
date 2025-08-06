@@ -1,108 +1,58 @@
 using System.IO;
 using Xunit;
 using musiclibcheck;
+using musiclibcheck.Services;
+using musiclibcheck.Interfaces;
 
 namespace musiclibcheck.Tests
 {
-    public class MusicAlbumCollectionTests
+    public class MusicLibraryCheckerIntegrationTests
     {
         [Fact]
-        public void LoadFromCsv_LoadsAlbumsCorrectly()
+        public async Task CheckLibraryAsync_ReturnsCorrectReportData()
         {
             // Arrange
             var csvContent = "Artist,\"Original Release Year\",Title\n" +
                              "\"Test Artist\",2001,\"Test Title\"\n" +
                              "Another Artist,1999,Another Title";
-            var tempFile = Path.GetTempFileName();
-            File.WriteAllText(tempFile, csvContent);
+            var tempCsvFile = Path.GetTempFileName();
+            File.WriteAllText(tempCsvFile, csvContent);
 
-            var collection = new MusicAlbumCollection();
-
-            // Act
-            collection.LoadFromCsv(tempFile);
-
-            // Assert
-            Assert.Equal(2, collection.Albums.Count);
-            Assert.Equal("Test Artist", collection.Albums[0].Artist);
-            Assert.Equal(2001, collection.Albums[0].OriginalReleaseYear);
-            Assert.Equal("Test Title", collection.Albums[0].Title);
-
-            Assert.Equal("Another Artist", collection.Albums[1].Artist);
-            Assert.Equal(1999, collection.Albums[1].OriginalReleaseYear);
-            Assert.Equal("Another Title", collection.Albums[1].Title);
-
-            // Cleanup
-            File.Delete(tempFile);
-        }
-
-        [Fact]
-        public void FindMissingAlbums_ReturnsEmptyList_WhenAllAlbumsExist()
-        {
-            // Arrange
             var tempDir = Path.Combine(Path.GetTempPath(), Path.GetRandomFileName());
             Directory.CreateDirectory(tempDir);
             
-            var artistDir = Path.Combine(tempDir, "Iron Maiden");
+            // Create one existing album
+            var artistDir = Path.Combine(tempDir, "Test Artist");
             Directory.CreateDirectory(artistDir);
-            
-            var albumDir = Path.Combine(artistDir, "1981. Killers");
+            var albumDir = Path.Combine(artistDir, "2001. Test Title");
             Directory.CreateDirectory(albumDir);
 
-            var collection = new MusicAlbumCollection();
-            collection.Albums.Add(new MusicAlbum("Iron Maiden", 1981, "Killers"));
+            IFileSystemHelper fileSystemHelper = new FileSystemHelper();
+            ICsvParser csvParser = new CsvParser();
+            IAlbumRepository albumRepository = new CsvAlbumRepository(csvParser);
+            ILibraryScanner libraryScanner = new DirectoryLibraryScanner(fileSystemHelper);
+            IReportGenerator reportGenerator = new TextFileReportGenerator(fileSystemHelper);
+
+            var checker = new MusicLibraryChecker(albumRepository, libraryScanner, reportGenerator);
 
             // Act
-            var missingAlbums = collection.FindMissingAlbums(tempDir);
+            var reportData = checker.CheckLibrary(tempCsvFile, tempDir);
 
             // Assert
-            Assert.Empty(missingAlbums);
+            Assert.Equal(2, reportData.TotalAlbums);
+            Assert.Equal(1, reportData.ExistingAlbums);
+            Assert.Equal(1, reportData.MissingAlbums);
+            Assert.Equal(50.0, reportData.MatchPercentage);
+            Assert.Equal(tempDir, reportData.DigitalLibraryPath);
+            Assert.Equal(tempCsvFile, reportData.CsvPath);
+            Assert.Single(reportData.MissingAlbumsList);
 
             // Cleanup
+            File.Delete(tempCsvFile);
             Directory.Delete(tempDir, true);
         }
-
-        [Fact]
-        public void FindMissingAlbums_ReturnsMissingAlbums_WhenAlbumsDoNotExist()
-        {
-            // Arrange
-            var tempDir = Path.Combine(Path.GetTempPath(), Path.GetRandomFileName());
-            Directory.CreateDirectory(tempDir);
-
-            var collection = new MusicAlbumCollection();
-            collection.Albums.Add(new MusicAlbum("Iron Maiden", 1981, "Killers"));
-            collection.Albums.Add(new MusicAlbum("Metallica", 1991, "Metallica"));
-
-            // Act
-            var missingAlbums = collection.FindMissingAlbums(tempDir);
-
-            // Assert
-            Assert.Equal(2, missingAlbums.Count);
-            Assert.Contains(missingAlbums, a => a.Artist == "Iron Maiden" && a.Title == "Killers");
-            Assert.Contains(missingAlbums, a => a.Artist == "Metallica" && a.Title == "Metallica");
-
-            // Cleanup
-            Directory.Delete(tempDir, true);
-        }
-
-        [Fact]
-        public void FindMissingAlbums_ReturnsPartialMissingAlbums_WhenSomeAlbumsExist()
-        {
-            // Arrange
-            var tempDir = Path.Combine(Path.GetTempPath(), Path.GetRandomFileName());
-            Directory.CreateDirectory(tempDir);
-            
-            // Create one artist directory with one album
-            var artistDir = Path.Combine(tempDir, "Iron Maiden");
-            Directory.CreateDirectory(artistDir);
-            var albumDir = Path.Combine(artistDir, "1981. Killers");
-            Directory.CreateDirectory(albumDir);
-
-            var collection = new MusicAlbumCollection();
-            collection.Albums.Add(new MusicAlbum("Iron Maiden", 1981, "Killers"));
-            collection.Albums.Add(new MusicAlbum("Metallica", 1991, "Metallica"));
-
-            // Act
-            var missingAlbums = collection.FindMissingAlbums(tempDir);
+    }
+}
 
             // Assert
             Assert.Single(missingAlbums);

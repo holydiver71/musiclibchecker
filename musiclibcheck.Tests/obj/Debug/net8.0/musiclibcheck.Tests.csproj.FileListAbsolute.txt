@@ -102,3 +102,4 @@
 /home/andy/Projects/musiclibchecker/musiclibcheck.Tests/obj/Debug/net8.0/musiclibcheck.Tests.pdb
 /home/andy/Projects/musiclibchecker/musiclibcheck.Tests/obj/Debug/net8.0/musiclibcheck.Tests.genruntimeconfig.cache
 /home/andy/Projects/musiclibchecker/musiclibcheck.Tests/obj/Debug/net8.0/ref/musiclibcheck.Tests.dll
+/home/andy/Projects/musiclibchecker/musiclibcheck.Tests/obj/Debug/net8.0/musiclibcheck.Tests.sourcelink.json

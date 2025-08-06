@@ -1,8 +1,8 @@
 ﻿using musiclibcheck;
+using musiclibcheck.Interfaces;
+using musiclibcheck.Services;
 
 Console.WriteLine("Loading music album collection...");
-
-var collection = new MusicAlbumCollection();
 
 // Check if CSV file path and digital library path are provided as command line arguments
 if (args.Length < 2)
@@ -28,76 +28,57 @@ if (!Directory.Exists(digitalLibraryPath))
     return;
 }
 
-collection.LoadFromCsv(csvPath);
-Console.WriteLine($"Loaded {collection.Albums.Count} albums from CSV file.");
-Console.WriteLine();
+// Set up dependencies using dependency injection pattern
+IFileSystemHelper fileSystemHelper = new FileSystemHelper();
+ICsvParser csvParser = new CsvParser();
+IAlbumRepository albumRepository = new CsvAlbumRepository(csvParser);
+ILibraryScanner libraryScanner = new DirectoryLibraryScanner(fileSystemHelper);
+IReportGenerator reportGenerator = new TextFileReportGenerator(fileSystemHelper);
 
-// Find missing albums and get statistics
+var musicLibraryChecker = new MusicLibraryChecker(albumRepository, libraryScanner, reportGenerator);
+
 try
 {
-    var missingAlbums = collection.FindMissingAlbums(digitalLibraryPath);
-    var existingAlbumsCount = collection.CountExistingAlbums(digitalLibraryPath);
-    var totalAlbumsInCollection = collection.Albums.Count;
-    var missingAlbumsCount = missingAlbums.Count;
+    // Perform the library check
+    var reportData = musicLibraryChecker.CheckLibrary(csvPath, digitalLibraryPath);
     
-    // Create summary
+    Console.WriteLine($"Loaded {reportData.TotalAlbums} albums from CSV file.");
+    Console.WriteLine();
+    
+    // Create summary for console output
     var summary = $"""
         Music Library Check Summary
         ===========================
         
         Collection Analysis:
-        - Total albums in CSV collection: {totalAlbumsInCollection}
-        - Albums found in digital library: {existingAlbumsCount}
-        - Albums missing from digital library: {missingAlbumsCount}
-        - Match percentage: {(existingAlbumsCount * 100.0 / totalAlbumsInCollection):F1}%
+        - Total albums in CSV collection: {reportData.TotalAlbums}
+        - Albums found in digital library: {reportData.ExistingAlbums}
+        - Albums missing from digital library: {reportData.MissingAlbums}
+        - Match percentage: {reportData.MatchPercentage:F1}%
         
-        Digital Library Path: {digitalLibraryPath}
-        CSV File: {csvPath}
-        Scan Date: {DateTime.Now:yyyy-MM-dd HH:mm:ss}
+        Digital Library Path: {reportData.DigitalLibraryPath}
+        CSV File: {reportData.CsvPath}
+        Scan Date: {reportData.ScanDate:yyyy-MM-dd HH:mm:ss}
         """;
     
     // Output summary to console
     Console.WriteLine(summary);
     Console.WriteLine();
     
-    // Generate output filename based on current timestamp
-    var outputFileName = $"missing_albums.txt";
+    // Generate output filename
+    var outputFileName = "missing_albums.txt";
     var outputPath = Path.Combine(Directory.GetCurrentDirectory(), outputFileName);
     
-    // Write detailed report to file
-    using (var writer = new StreamWriter(outputPath))
+    // Generate the detailed report
+    musicLibraryChecker.GenerateReport(reportData, outputPath);
+    
+    if (reportData.MissingAlbums == 0)
     {
-        writer.WriteLine(summary);
-        writer.WriteLine();
-        
-        if (missingAlbumsCount == 0)
-        {
-            writer.WriteLine("✓ All albums from the CSV file are present in your digital library!");
-            Console.WriteLine("✓ All albums from the CSV file are present in your digital library!");
-        }
-        else
-        {
-            writer.WriteLine($"Missing Albums Details ({missingAlbumsCount} albums):");
-            writer.WriteLine("".PadRight(50, '='));
-            writer.WriteLine();
-            
-            Console.WriteLine($"⚠ Found {missingAlbumsCount} missing album(s) in your digital library:");
-            
-            foreach (var album in missingAlbums)
-            {
-                var missingAlbumInfo = $"Missing: {album.Artist} - {album.Title} ({album.OriginalReleaseYear})";
-                
-                // Sanitize names for filesystem compatibility (same logic as in MusicAlbumCollection)
-                var sanitizedArtist = collection.SanitizeForFilenamePublic(album.Artist);
-                var sanitizedTitle = collection.SanitizeForFilenamePublic(album.Title);
-                var expectedPathInfo = $"  Expected path: {Path.Combine(digitalLibraryPath, sanitizedArtist, $"{album.OriginalReleaseYear}. {sanitizedTitle}")}";
-                
-                // Write to file only
-                writer.WriteLine(missingAlbumInfo);
-                writer.WriteLine(expectedPathInfo);
-                writer.WriteLine();
-            }
-        }
+        Console.WriteLine("✓ All albums from the CSV file are present in your digital library!");
+    }
+    else
+    {
+        Console.WriteLine($"⚠ Found {reportData.MissingAlbums} missing album(s) in your digital library:");
     }
     
     Console.WriteLine();

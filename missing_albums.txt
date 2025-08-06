@@ -1,0 +1,22 @@
+Music Library Check Summary
+===========================
+
+Collection Analysis:
+- Total albums in CSV collection: 2
+- Albums found in digital library: 0
+- Albums missing from digital library: 2
+- Match percentage: 0.0%
+
+Digital Library Path: /tmp/test-music
+CSV File: test_albums.csv
+Scan Date: 2025-08-07 00:13:56
+
+Missing Albums Details (2 albums):
+==================================================
+
+Missing: AC/DC - Back In Black (1980)
+  Expected path: /tmp/test-music/AC-DC/1980. Back In Black
+
+Missing: Iron Maiden - Killers (1981)
+  Expected path: /tmp/test-music/Iron Maiden/1981. Killers
+

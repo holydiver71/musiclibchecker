@@ -12,3 +12,4 @@
 /home/andy/Projects/musiclibchecker/musiclibcheck/obj/Debug/net8.0/musiclibcheck.pdb
 /home/andy/Projects/musiclibchecker/musiclibcheck/obj/Debug/net8.0/musiclibcheck.genruntimeconfig.cache
 /home/andy/Projects/musiclibchecker/musiclibcheck/obj/Debug/net8.0/ref/musiclibcheck.dll
+/home/andy/Projects/musiclibchecker/musiclibcheck/obj/Debug/net8.0/musiclibcheck.sourcelink.json
